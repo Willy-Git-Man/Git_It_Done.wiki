@@ -2,8 +2,8 @@
 * Create Tasks (API)
 * Organize Tasks by List (API)
 * Authenticated Login
-* Search
-* List Summary (ordered by due date)
+* Search 
+* List Summary (ordered by due date) (Ajax)
 
 # Features
 * User authorization/signup/login (does not count towards the total)
