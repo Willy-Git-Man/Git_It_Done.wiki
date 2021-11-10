@@ -1,7 +1,10 @@
 # Each MVP should contain:
-* adequate styling
-* smooth, bug-free code
-* proper and sufficient seed data
+* Create Tasks
+* Organize Tasks by List
+* Authenticated Login
+* Search
+* List Summary (ordered by due date)
+
 # Features
 * User authorization/signup/login (does not count towards the total)
 * Users can add/remove movies from their shelf (graveyard)
