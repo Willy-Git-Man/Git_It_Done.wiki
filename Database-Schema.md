@@ -1,4 +1,4 @@
-#Tasks
+|Tasks|
 | id  | int |
 | ------------- | ------------- |
 | task_name  | varchar  |
