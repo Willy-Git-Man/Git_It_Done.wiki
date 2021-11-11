@@ -39,11 +39,54 @@
 * As a registered user on the `/tasks` page, I would like to be able to add things to my to-do list
 
 > When I want to add a to-do
+
 * I would like to type in a new task and upon submission have it appear in my task list 
+
 >-So that I can keep track of all my to-dos on one page
 
 #`Create List`
+
 * As a registered user on the `/tasks` page, I would like to be able to add a list to later fill with to-do tasks
+
+>When I want to make a new list 
+
+*I would like to type in a new list name and upon submission have an empty list appear on the same page
+
+>-So that I can add tasks to it
+
+#`Edit task / Delete task`
+
+* As a registered user I would like to be able to edit or delete tasks
+
+>When I want to make changes to or delete existing tasks
+
+>-So that I can edit or delete a task
+
+#`Edit list / Delete list`
+
+* As a registered user I would like to be able to edit or delete lists
+
+>When I want to make changes to or delete existing lists
+
+>-So that I can edit or delete a list
+
+#`Search bar`
+
+*As a registered user I would like to be able to find tasks or lists through the search bar 
+
+> I expect to find what I'm looking for even if my input does not match the task or list verbatim 
+
+>-So that I can easily navigate through my entries
+
+#`User authorization`
+
+*As a non-registered user I would like to be denied registered user privileges 
+
+> I expect to be denied entrance at the door
+
+>-So that I cannot edit or delete anyone's tasks/lists
+
+
 
 
 
