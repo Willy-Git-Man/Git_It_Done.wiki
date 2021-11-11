@@ -35,6 +35,10 @@
 > -So that I can try again without needing to refill forms I entered valid data into.
 
 
+#`Create Task`
+* As a registered user on the `/tasks` page, I would like to be able to add things to my to-do list
+
+* I would like to type in a new task and upon submission have it appear in my task list 
 
 
 
