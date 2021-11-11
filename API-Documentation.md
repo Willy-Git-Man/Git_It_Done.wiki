@@ -1,7 +1,7 @@
 # Posts
 * A logged in user can delete a task that they created without causing the page to refresh or redirect `Delete /posts/:id
 ```js
-{"message": "Successful"
+{"message": "Successful"}
 ```
 
 
