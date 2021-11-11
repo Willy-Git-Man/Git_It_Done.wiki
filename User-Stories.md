@@ -38,7 +38,15 @@
 #`Create Task`
 * As a registered user on the `/tasks` page, I would like to be able to add things to my to-do list
 
+> When I want to add a to-do
 * I would like to type in a new task and upon submission have it appear in my task list 
+>-So that I can keep track of all my to-dos on one page
+
+#`Create List`
+* As a registered user on the `/tasks` page, I would like to be able to add a list to later fill with to-do tasks
+
+
+
 
 
 
