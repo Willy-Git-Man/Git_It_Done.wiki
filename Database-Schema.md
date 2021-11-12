@@ -7,10 +7,10 @@
 | task_notes | text |
 |listId | int |
 
-`listId` references Lists table
+`listId` references `Lists` table
 
 
-
+----------------------------------
 
 `Lists`
 | id  | int |
@@ -18,10 +18,10 @@
 | list_name  | varchar  |
 | userId  | int  |
 
-`userId` references Users table 
+`userId` references `Users` table 
 
 
-
+----------------------------------
 
 `Users`
 | id  | int |
@@ -31,7 +31,7 @@
 | email | email |
 | hashedPassword | hashedPassword |
 
-
+----------------------------------
 
 `Subtasks`
 | id  | int |
@@ -42,5 +42,5 @@
 | sub_notes | text |
 |taskId | int |
 
-`taskId` references Tasks table 
+`taskId` references `Tasks` table 
 
