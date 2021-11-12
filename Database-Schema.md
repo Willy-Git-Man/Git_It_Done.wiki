@@ -6,6 +6,7 @@
 | task_date| date |
 | task_notes | text |
 |listId | int |
+
 `listId` references lists table
 
 
@@ -34,5 +35,6 @@
 | sub_date| date |
 | sub_notes | text |
 |taskId | int |
+
 `taskId` references tasks table 
 
