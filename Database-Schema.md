@@ -7,7 +7,7 @@
 | task_notes | text |
 |listId | int |
 
-`listId` references lists table
+`listId` references Lists table
 
 
 
@@ -18,7 +18,7 @@
 | list_name  | varchar  |
 | userId  | int  |
 
-`userId` references users table 
+`userId` references Users table 
 
 
 
@@ -42,5 +42,5 @@
 | sub_notes | text |
 |taskId | int |
 
-`taskId` references tasks table 
+`taskId` references Tasks table 
 
