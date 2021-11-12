@@ -10,7 +10,7 @@
 `listId` references `Lists` table
 
 
-----------------------------------
+-------------------
 
 `Lists`
 | id  | int |
@@ -20,8 +20,7 @@
 
 `userId` references `Users` table 
 
-
-----------------------------------
+-------------------
 
 `Users`
 | id  | int |
@@ -31,7 +30,7 @@
 | email | email |
 | hashedPassword | hashedPassword |
 
-----------------------------------
+-------------------
 
 `Subtasks`
 | id  | int |
