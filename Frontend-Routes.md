@@ -18,9 +18,9 @@ This page displays a list with which a logged in user can craft a new List
 `GET /lists:id`
 `GET /lists`
 
-## `lists/list:id/tasks/task:id`
+## `lists/list:id/tasks`
 This page displays a list with which a logged in user can craft a new Task
 `GET /:taskId`
 `GET /tasks`
-`POST /tasks/:taskId`
+`POST /tasks`
 
