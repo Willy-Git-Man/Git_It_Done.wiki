@@ -2,11 +2,25 @@
 
 ## Log in page
 This page displays a log in form
-`Get /login`
+* `GET /login`
+* `POST /login`
 
 
-## `/Navbar`
 
 ## `Sign Up`
+*`GET /signup`
+*`POST /signup`
 
-## `fauxtweets`
+
+## `lists/list:id`
+This page displays a list with which a logged in user can craft a new List
+`POST /lists:id`
+`GET /lists:id`
+`GET /lists`
+
+## `lists/list:id/tasks/task:id`
+This page displays a list with which a logged in user can craft a new Task
+`GET /:taskId`
+`GET /tasks`
+`POST /tasks/:taskId`
+
