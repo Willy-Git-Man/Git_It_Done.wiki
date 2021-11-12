@@ -6,6 +6,8 @@
 | task_date| date |
 | task_notes | text |
 |listId | int |
+`listId` references lists table
+
 
 `Lists`
 | id  | int |
@@ -13,13 +15,16 @@
 | list_name  | varchar  |
 | userId  | int  |
 
+`userId` references users table 
+
+
 `Users`
 | id  | int |
 | ------------- | ------------- |
 | first_name  | varchar  |
 | last_name  | varchar  |
 | email | email |
-| password | password |
+| hashedPassword | hashedPassword |
 
 `Subtasks`
 | id  | int |
@@ -29,4 +34,5 @@
 | sub_date| date |
 | sub_notes | text |
 |taskId | int |
+`taskId` references tasks table 
 
