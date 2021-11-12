@@ -1,10 +1,12 @@
-# `Login`
+## `/Login`
 
 ## Log in page
-This page 
+This page displays a log in form
+`Get /login`
 
-# `Navbar`
 
-# `Sign Up`
+## `/Navbar`
 
-# `fauxtweets`
+## `Sign Up`
+
+## `fauxtweets`
