@@ -1,9 +1,50 @@
-# Posts
+# Create Task
+A logged in user can create a task without causing the page to refresh or redirect 
+* `Create /posts/:id`
+```js
+{"message": "Task Created"}
+```
+
+# Update Task
+A logged in user can update a task that they created without causing the page to refresh or redirect 
+* `Patch /posts/:id`
+```js
+{"message": "Task Updated"}
+```
+
+# Delete Task
 A logged in user can delete a task that they created without causing the page to refresh or redirect 
 * `Delete /posts/:id`
 ```js
-{"message": "Successful"}
+{"message": "Task Deleted"}
 ```
+
+-----------------------
+
+# Create List
+A logged in user can create a list without causing the page to refresh or redirect 
+* `Create /posts/:id`
+```js
+{"message": "List Created"}
+```
+
+# Update List
+A logged in user can update a list that they created without causing the page to refresh or redirect 
+* `Patch /posts/:id`
+```js
+{"message": "List Updated"}
+```
+
+# Delete List
+A logged in user can delete a list that they created without causing the page to refresh or redirect 
+* `Delete /posts/:id`
+```js
+{"message": "List Deleted"}
+```
+---------------------
+
+
+
 
 
 
