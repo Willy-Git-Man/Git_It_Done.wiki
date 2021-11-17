@@ -14,12 +14,12 @@ This page displays a log in form
 
 ## `lists/list:id`
 This page displays a list with which a logged in user can craft a new List
-`POST /lists:id`
-`GET /lists:id`
+`POST /lists`
+`GET /lists/list:id`
 `GET /lists`
 
-## `lists/list:id/tasks`
+## `lists/list:id/task`
 This page displays a list with which a logged in user can craft a new Task
-`GET /lists/list:id/:taskId`
-`POST /lists/list:id/:taskId`
+`GET /lists/list:id/task`
+`POST /lists/list:id/task`
 
