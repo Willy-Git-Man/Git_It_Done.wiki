@@ -1,25 +1,28 @@
 ## `/Login`
 
-## Log in page
-This page displays a log in form
+## `Log in page`
+This page displays a log in form.
 * `GET /users/login`
 * `POST /users/login`
 
+## `Register`
+This page displays a registration form.
+* `GET /users/register`
+* `POST /users/register`
 
+## `Lists`
+This page displays all the lists of a logged in user.
+* `GET /lists` 
+This POST route allows the user to create a new list.
+* `POST /lists`
 
-## `Sign Up`
-*`GET /users/register`
-*`POST /users/register`
+## `lists/:listId`
+This page displays the tasks associated with a particular list.
+* `GET /lists/:listId`
+This POST route allows the user to create a new task in a list.
+* `POST /lists/:listId`
 
-
-## `lists/list:id`
-This page displays a list with which a logged in user can craft a new List
-`POST /lists`
-`GET /lists/list:id`
-`GET /lists`
-
-## `lists/list:id/task`
-This page displays a list with which a logged in user can craft a new Task
-`GET /lists/list:id/task`
-`POST /lists/list:id/task`
+## `lists/:listId/:taskId`
+This page displays all the details of a selected task.
+* `GET lists/:listId/:taskId`
 
