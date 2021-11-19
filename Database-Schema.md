@@ -30,16 +30,4 @@
 | email | email |
 | hashedPassword | hashedPassword |
 
--------------------
-
-`Subtasks`
-| id  | int |
-| ------------- | ------------- |
-| sub_name  | varchar  |
-| sub_status  | boolean  |
-| sub_date| date |
-| sub_notes | text |
-|taskId | int |
-
-`taskId` references `Tasks` table 
 
