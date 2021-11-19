@@ -12,14 +12,14 @@ This page displays a registration form.
 
 ## `Lists`
 This page displays all the lists of a logged in user.
+The post route allows the user to create a new list.
 * `GET /lists` 
-This POST route allows the user to create a new list.
 * `POST /lists`
 
 ## `lists/:listId`
 This page displays the tasks associated with a particular list.
+The post route allows the user to create a new task in a list.
 * `GET /lists/:listId`
-This POST route allows the user to create a new task in a list.
 * `POST /lists/:listId`
 
 ## `lists/:listId/:taskId`
