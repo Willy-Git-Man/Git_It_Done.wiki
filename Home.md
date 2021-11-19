@@ -1,6 +1,6 @@
 Git it Done is a to-do list for the unorganized trying to change their habits; together we'll GIT IT DONE!
 
-# [Feature List](https://github.com/Willy-Git-Man/Git_It_Done/wiki/Feature-List)
+# [Feature List](https://github.com/Willy-Git-Man/Git_It_Done/wiki/MVP-Feature-List)
 
 # [User Stories](https://github.com/Willy-Git-Man/Git_It_Done/User-Stories)
 
