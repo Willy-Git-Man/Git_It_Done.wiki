@@ -1,90 +1,60 @@
-# Sign Up
+# `Register`
 
 * As an unregistered and restricted user, I want to be able to sign up for the website via a sign-up form.
 
-> When I'm on the /signup page:
-
-* I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-
+> When I'm on the /users/register page:
+* I would like to be able to enter my email, name, and preferred password on a clearly laid out form.
 * I would like the website to log me in upon successful completion of the sign-up form.
-
-> -So that I can seamlessly access the site's functionality
+>- So that I can seamlessly access the site's functionality
 
 > When I enter invalid data on the sign-up form:
-
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+>- So that I can try again without needing to refill forms I entered valid data into.
 
-> -So that I can try again without needing to refill forms I entered valid data into.
-
-
-# Log in
-
+# `Log in`
 * As a registered and authorized user, I want to be able to log in to the website via a log in form.
 
 > When I'm on the /login page:
-
 * I would like to be able to enter my email and password on a clearly laid out form.
-
 * I would like the website to log me in upon successful completion of the lob-up form.
-> -So that I can seamlessly access the site's functionality
+>- So that I can seamlessly access the site's functionality
 
 > When I enter invalid data on the log-up form:
-
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+>- So that I can try again without needing to refill forms I entered valid data into.
 
-> -So that I can try again without needing to refill forms I entered valid data into.
 
+# `View my Lists`
+* As a registered user on the `/lists` page, I would like to be able to see all of my lists.
 
-#`Create Task`
-* As a registered user on the `/tasks` page, I would like to be able to add things to my to-do list
+# `Create List`
+> When I want to make a new list 
+* I would like to type in a new list name and upon submission have the new list appear on the same page
+>- So that I can add tasks to it
 
-> When I want to add a to-do
-
-* I would like to type in a new task and upon submission have it appear in my task list 
-
->-So that I can keep track of all my to-dos on one page
-
-#`Create List`
-
-* As a registered user on the `/tasks` page, I would like to be able to add a list to later fill with to-do tasks
-
->When I want to make a new list 
-
-*I would like to type in a new list name and upon submission have an empty list appear on the same page
-
->-So that I can add tasks to it
-
-#`Edit task / Delete task`
-
-* As a registered user I would like to be able to edit or delete tasks
-
->When I want to make changes to or delete existing tasks
-
->-So that I can edit or delete a task
-
-#`Edit list / Delete list`
-
-* As a registered user I would like to be able to edit or delete lists
-
+# `Edit list / Delete list`
 >When I want to make changes to or delete existing lists
+* I would like to be able to edit or delete a specific list and have those changes be reflected on my lists page
+>- So that I can have an up-to-date list page
 
->-So that I can edit or delete a list
+# `Create Task`
+> When I want to add a task
+* I would like to type in a new task and upon submission have it appear in my list.
+>- So that I can keep track of all my tasks for a list.
 
-#`Search bar`
+# `Edit task / Delete task`
+> When I want to edit or delete a task
+* I would like to be able to edit or delete tasks (including marking a completed task as incomplete) and have it updated on my list.
+>- So that I can have an up-to-date task list
 
-*As a registered user I would like to be able to find tasks or lists through the search bar 
+# `Search bar`
+> When I want to search for a specific task
+* I would like to be able to find a task without clicking on a specific list
+>- So that I can easily navigate through my tasks
 
-> I expect to find what I'm looking for even if my input does not match the task or list verbatim 
-
->-So that I can easily navigate through my entries
-
-#`User authorization`
-
-*As a non-registered user I would like to be denied registered user privileges 
-
-> I expect to be denied entrance at the door
-
->-So that I cannot edit or delete anyone's tasks/lists
+# `User authorization`
+* I would like a user authorization feature
+>- So that only I can edit my lists or tasks
 
 
 
