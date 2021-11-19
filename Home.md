@@ -4,8 +4,8 @@ Git it Done is a to-do list for the unorganized trying to change their habits; t
 
 # [User Stories](https://github.com/Willy-Git-Man/Git_It_Done/wiki/User-Stories)
 
-# [Database Schema](https://github.com/Willy-Git-Man/Git_It_Done/Database-Schema)
+# [Database Schema](https://github.com/Willy-Git-Man/Git_It_Done/wiki/Database-Schema)
 
-# [API Documentation](https://github.com/Willy-Git-Man/Git_It_Done/API-Documentation)
+# [API Documentation](https://github.com/Willy-Git-Man/Git_It_Done/wiki/API-Documentation)
 
 # [Front End Routes](https://github.com/Willy-Git-Man/Git_It_Done/wiki/Frontend-Routes)
