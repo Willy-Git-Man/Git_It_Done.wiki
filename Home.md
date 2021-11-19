@@ -2,7 +2,7 @@ Git it Done is a to-do list for the unorganized trying to change their habits; t
 
 # [Feature List](https://github.com/Willy-Git-Man/Git_It_Done/wiki/MVP-Feature-List)
 
-# [User Stories](https://github.com/Willy-Git-Man/Git_It_Done/User-Stories)
+# [User Stories](https://github.com/Willy-Git-Man/Git_It_Done/wiki/User-Stories)
 
 # [Database Schema](https://github.com/Willy-Git-Man/Git_It_Done/Database-Schema)
 
