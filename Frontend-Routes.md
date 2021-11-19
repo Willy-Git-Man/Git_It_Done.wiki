@@ -26,10 +26,6 @@ This page displays the form to edit the name of a list. The post route allows th
 * `GET /lists/:listId/edit`
 * `POST /lists/:listId/edit`
 
-## `Delete Lists`
-This route is used to delete a specific list.
-* `GET lists/:listId/delete`
-
 ## `Show task information`
 This page displays all the details of a selected task.
 * `GET lists/:listId/:taskId`
@@ -42,10 +38,6 @@ This page displays the form to edit the information (name, status, due date, and
 ## `Change task status`
 This route marks completed tasks as incomplete. Incomplete tasks can be edited; completed tasks can only be marked as incomplete or deleted.
 * `GET /lists/:listId/incomplete`
-
-## `Delete task`
-This route is used to delete a specific task.
-* `GET lists/:listId/delete`
 
 ## `Search for tasks`
 This route allows the user to search for tasks in the database and shows a page with matching tasks.
