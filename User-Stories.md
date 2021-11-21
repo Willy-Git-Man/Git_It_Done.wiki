@@ -23,9 +23,12 @@
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 >- So that I can try again without needing to refill forms I entered valid data into.
 
-
 # `View my Lists`
 * As a registered user on the `/lists` page, I would like to be able to see all of my lists.
+
+# `List Summary`
+* As a registered user on the `/lists` page, I would like to see a summary of total tasks, complete tasks, incomplete tasks for all lists.
+* As a registered user on the `/lists/:listId` page, I would like to see a summary of total tasks, complete tasks, incomplete tasks for that list.
 
 # `Create List`
 > When I want to make a new list 
